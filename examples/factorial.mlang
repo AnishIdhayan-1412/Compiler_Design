@@ -1,0 +1,23 @@
+// ============================================================
+// factorial.mlang — Compute 10! (iterative)
+// Demonstrates: variables, while loop, conditionals
+// ============================================================
+
+let n: int = 10;
+let result: int = 1;
+let i: int = 1;
+
+while i <= n {
+    result = result * i;
+    i = i + 1;
+}
+
+// result = 3628800
+print(result);
+
+// Verify with a conditional
+if result == 3628800 {
+    print(1);   // correct!
+} else {
+    print(0);   // wrong
+}

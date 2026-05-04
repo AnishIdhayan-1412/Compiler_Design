@@ -1,0 +1,69 @@
+// ============================================================
+// demo.mlang — Full Feature Demonstration of MathLang
+// Tests ALL language constructs for the compiler demo
+// ============================================================
+
+// ── 1. Variable Declarations ─────────────────────────────
+let a: int   = 100;
+let b: int   = 37;
+let x: float = 2.71828;
+let flag: bool = false;
+
+// ── 2. Arithmetic Expressions ────────────────────────────
+let sum:  int = a + b;          // 137
+let diff: int = a - b;          // 63
+let prod: int = a * b;          // 3700
+let quot: int = a / b;          // 2
+let rem:  int = a % b;          // 26
+
+print(sum);
+print(diff);
+print(prod);
+print(quot);
+print(rem);
+
+// ── 3. Float Arithmetic ──────────────────────────────────
+let area: float = 3.14159 * 5.0 * 5.0;   // ~78.53975
+print(area);
+
+// ── 4. Comparison & Boolean ──────────────────────────────
+let is_big: bool  = sum > 100;
+let is_zero: bool = rem == 0;
+print(is_big);     // 1 (true)
+print(is_zero);    // 0 (false)
+
+// ── 5. If-Else ───────────────────────────────────────────
+if a > b {
+    print(a);       // prints 100
+} else {
+    print(b);
+}
+
+// Nested if
+if is_big {
+    if rem > 10 {
+        print(rem);   // prints 26
+    } else {
+        print(0);
+    }
+} else {
+    print(999);
+}
+
+// ── 6. While Loop ────────────────────────────────────────
+// Count 1..5, printing squares
+let i: int = 1;
+while i <= 5 {
+    let sq: int = i * i;
+    print(sq);        // 1 4 9 16 25
+    i = i + 1;
+}
+
+// ── 7. Complex Condition ─────────────────────────────────
+let p: int = 7;
+let q: int = 3;
+let ok: bool = p > 5 and q < 10;
+print(ok);    // 1
+
+let either: bool = p < 0 or q > 0;
+print(either); // 1

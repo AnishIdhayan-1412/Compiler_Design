@@ -1,0 +1,20 @@
+// ============================================================
+// fibonacci.mlang — First 10 Fibonacci numbers
+// Demonstrates: variables, while loop, arithmetic, print
+// ============================================================
+
+let a: int = 0;
+let b: int = 1;
+let i: int = 0;
+let temp: int = 0;
+
+print(a);
+print(b);
+
+while i < 8 {
+    temp = a + b;
+    a = b;
+    b = temp;
+    print(b);
+    i = i + 1;
+}

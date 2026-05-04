@@ -1,0 +1,12 @@
+// ============================================================
+// hello.mlang — Hello World in MathLang
+// The simplest MathLang program: variables and print
+// ============================================================
+
+let x: int = 42;
+let pi: float = 3.14159;
+let flag: bool = true;
+
+print(x);
+print(pi);
+print(flag);
